@@ -1,4 +1,4 @@
-# Análise de Caixa Branca — Controle de Estoque por Arquivo CSV
+# Análise de Caixa Branca — cenário 2- controle de Estoque 
 
 ## 1. Introdução
 
