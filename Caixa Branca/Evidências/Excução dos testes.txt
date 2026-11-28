@@ -1,0 +1,22 @@
+
+=== INICIO DA EXECUCAO DE TESTES (CENARIO 2 - ESTOQUE CSV) ===
+
+--- Testes na versao REVISADA ---
+[PASSOU] CT01_Revisado_ConsultarProdutoExistente
+[PASSOU] CT02_Revisado_ConsultarProdutoInexistente
+[PASSOU] CT03_Revisado_ArquivoEstoqueInexistente
+[PASSOU] CT04_Revisado_ArquivoEstoqueVazioRetornaZero
+[PASSOU] CT05_Revisado_LinhaMalformadaLancaIllegalState
+[PASSOU] CT06_Revisado_RegistrarSaidaSucesso
+[PASSOU] CT07_Revisado_RegistrarSaidaSaldoInsuficiente
+[PASSOU] CT08_Revisado_RegistrarSaidaSaldoExatoZeraEstoque
+[PASSOU] CT09_Revisado_QuantidadeZeroOuNegativa
+[PASSOU] CT10_Revisado_FalhaEscritaMovimentacaoFazRollback
+
+--- Evidencias de comportamento/falha na versao ORIGINAL ---
+[PASSOU] LEG01_Original_ArquivoInexistenteRetornaZeroSilenciosamente
+[PASSOU] LEG02_Original_PermiteSaidaZeroSemValidacao
+
+=== RESUMO ===
+Total: 12 | Passaram: 12 | Falharam/Falhas-esperadas-legado: 0
+BUILD SUCCESSFUL (total time: 1 second)
