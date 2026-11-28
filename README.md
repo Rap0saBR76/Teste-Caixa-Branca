@@ -146,7 +146,7 @@ Em cada grafo existe um único componente conectado, portanto `P = 1`.
 
 **Diagrama de fluxo:**
 
-![Grafo do método consultarQuantidade](Diagramas/Consultar%20quantidade.png)
+![Grafo do método consultarQuantidade](Caixa%20Branca/Diagramas/Consultar%20quantidade.png)
 
 **Contagem do grafo:**
 
@@ -188,7 +188,7 @@ Os caminhos representam um conjunto básico linearmente independente, e não tod
 
 **Diagrama de fluxo:**
 
-![Grafo do método registrarSaida](Diagramas/Registrar%20sa%C3%ADda.jpeg)
+![Grafo do método registrarSaida](Caixa%20Branca/Diagramas/Registrar%20sa%C3%ADda.jpeg)
 
 **Contagem do grafo:**
 
